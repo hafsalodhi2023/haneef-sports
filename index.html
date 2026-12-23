@@ -1,0 +1,749 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Haneef Sports — Premium sports gear, apparel, and equipment. Gear up. Push limits. Own the game." />
+  <title>Haneef Sports — Gear Up. Own the Game.</title>
+  <link rel="icon" type="image/jpeg" href="assets/haneef-sports-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ==================== NAV ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Haneef Sports home">
+        <span class="brand-mark">
+          <img class="brand-logo" src="assets/haneef-sports-logo.jpg" alt="Haneef Sports logo" width="42" height="42" />
+        </span>
+        <span class="brand-name">Haneef <span class="brand-accent">Sports</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="products.html">Products</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+          <li><a class="nav-link" href="delivery.html">Delivery</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="icon-btn account-icon-btn" href="account.html" aria-label="Customer account" title="My Account">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21v-1a8 8 0 0 1 16 0v1" />
+            </svg>
+          </a>
+          <button class="icon-btn" id="search-toggle" aria-label="Search products" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+          </button>
+          <button class="cart-btn" id="cart-btn" aria-label="Open cart">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M6 8V6a6 6 0 1 1 12 0v2" />
+              <path d="M3 8h18l-1 13H4L3 8z" />
+            </svg>
+            <span class="cart-label">Cart</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Search bar (expandable) -->
+    <div class="search-bar" id="search-bar" aria-hidden="true">
+      <div class="container search-bar-inner">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20l-3.5-3.5" />
+        </svg>
+        <input type="search" id="product-search" class="search-input" placeholder="Search for gear, shoes, apparel..."
+          aria-label="Search products" />
+        <button class="search-close" id="search-close" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920&auto=format&fit=crop" alt=""
+        class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow hero-eyebrow">
+        <span class="eyebrow-line" aria-hidden="true"></span>
+        The 2026 Performance Collection
+      </p>
+      <h1 class="hero-title">
+        <span class="hero-title-line">GEAR UP.</span>
+        <span class="hero-title-line hero-title-outline">PUSH LIMITS.</span>
+        <span class="hero-title-line hero-title-accent">OWN THE GAME.</span>
+      </h1>
+      <p class="hero-lead">
+        Premium sports gear built for athletes who refuse to settle.
+        From the gym to the field &mdash; perform at your peak.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#shop">
+          <span>Shop the collection</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a class="btn btn-ghost" href="#collections">Explore categories</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50K<span class="stat-plus">+</span></span>
+          <span class="stat-label">Athletes trust us</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">500<span class="stat-plus">+</span></span>
+          <span class="stat-label">Premium products</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">4.9<span class="stat-plus">/5</span></span>
+          <span class="stat-label">Average rating</span>
+        </div>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#shop" aria-label="Scroll to shop">
+      <span>Scroll</span>
+      <span class="hero-scroll-line" aria-hidden="true"></span>
+    </a>
+  </section>
+  <!-- ==================== TRUST BAR ==================== -->
+  <div class="trust-bar">
+    <div class="container trust-bar-inner">
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" aria-hidden="true">
+          <rect x="2" y="7" width="20" height="13" rx="2" />
+          <path d="M16 7V5a4 4 0 0 0-8 0v2" />
+        </svg>
+        <span>Secure checkout</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="M12 5l7 7-7 7" />
+          <path d="M3 19h18" />
+        </svg>
+        <span>Free shipping over $75</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M3 12a9 9 0 1 0 3-6.7" />
+          <path d="M3 3v5h5" />
+          <path d="M12 7v5l3 3" />
+        </svg>
+        <span>30-day easy returns</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M12 2l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 8.8l6.5-.9L12 2z" />
+        </svg>
+        <span>Top-rated quality</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOP / PRODUCTS ==================== -->
+  <section class="section section-shop" id="shop">
+    <div class="container">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>The lineup</p>
+          <h2 class="section-title">Built for <span class="text-accent">performance.</span></h2>
+          <p class="section-lead">Hand-picked gear across every sport. Quality you can feel, performance you can trust.
+          </p>
+        </div>
+        <div class="section-head-aside">
+          <span class="product-count"><span id="product-count-num">12</span> products</span>
+        </div>
+      </div>
+
+      <div class="shop-controls">
+        <div class="filter-pills" id="filter-pills" aria-label="Filter by category">
+          <button class="pill is-active" data-filter="all">All</button>
+          <button class="pill" data-filter="footwear">Footwear</button>
+          <button class="pill" data-filter="apparel">Apparel</button>
+          <button class="pill" data-filter="equipment">Equipment</button>
+          <button class="pill" data-filter="accessories">Accessories</button>
+        </div>
+        <div class="sort-wrap">
+          <label class="sort-label" for="sort-select">Sort by</label>
+          <select id="sort-select" class="sort-select">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+            <option value="newest">Newest</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <!-- Products rendered by JS -->
+      </div>
+
+      <p class="no-results hidden" id="no-results">
+        <span class="no-results-icon" aria-hidden="true">&#9906;</span>
+        No products match your search. Try a different term or filter.
+      </p>
+
+      <!-- Customer feedback & ratings under the products -->
+      <div class="feedback-section" id="customer-feedback">
+        <div class="feedback-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Customer feedback</p>
+            <h3 class="feedback-title">Real reviews. <span class="text-accent">Real results.</span></h3>
+            <p class="feedback-sub">See what athletes say about our gear, or leave your own rating below.</p>
+          </div>
+          <div class="feedback-select-wrap">
+            <label class="sort-label" for="feedback-product">Choose a product</label>
+            <select id="feedback-product" class="sort-select"></select>
+          </div>
+        </div>
+
+        <div class="feedback-layout">
+          <div class="feedback-score">
+            <span class="feedback-score-num" id="feedback-avg">4.8</span>
+            <div id="feedback-stars"></div>
+            <p class="feedback-score-count" id="feedback-count">Based on 0 reviews</p>
+            <a class="text-link" id="feedback-view-all" href="product.html?id=apx-001#reviews">All reviews</a>
+          </div>
+          <div class="feedback-list" id="feedback-list"></div>
+        </div>
+
+        <form class="feedback-form" id="feedback-form" novalidate>
+          <h4>Write a review for <span id="feedback-form-product">Velocity Pro Runner</span></h4>
+          <div class="star-picker" id="feedback-star-picker" aria-label="Select your rating">
+            <button type="button" data-star="1" aria-label="1 star">&#9733;</button>
+            <button type="button" data-star="2" aria-label="2 stars">&#9733;</button>
+            <button type="button" data-star="3" aria-label="3 stars">&#9733;</button>
+            <button type="button" data-star="4" aria-label="4 stars">&#9733;</button>
+            <button type="button" data-star="5" aria-label="5 stars">&#9733;</button>
+          </div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="field-label-light" for="feedback-name">Your name</label>
+              <input type="text" id="feedback-name" class="field-input-light" placeholder="e.g. Alex M." required />
+            </div>
+            <div class="form-group">
+              <label class="field-label-light" for="feedback-title-input">Review headline</label>
+              <input type="text" id="feedback-title-input" class="field-input-light"
+                placeholder="Sum it up in a few words" required />
+            </div>
+            <div class="form-group full">
+              <label class="field-label-light" for="feedback-text">Your feedback</label>
+              <textarea id="feedback-text" class="field-textarea" style="min-height:110px;"
+                placeholder="Tell other athletes how this gear performed for you..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top:16px;">Submit feedback</button>
+          <p class="form-message" id="feedback-message" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FEATURED BANNER ==================== -->
+  <section class="feature-banner">
+    <div class="feature-banner-media" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1920&auto=format&fit=crop" alt=""
+        loading="lazy" />
+      <div class="feature-banner-overlay"></div>
+    </div>
+    <div class="container feature-banner-inner">
+      <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span>Limited drop</p>
+      <h2 class="feature-banner-title">The <span class="text-accent">Pro-Training</span><br />Series</h2>
+      <p class="feature-banner-lead">Engineered for elite performance. Lightweight, breathable, and built to outlast
+        your toughest sessions.</p>
+      <a class="btn btn-primary" href="#shop" data-filter-link="apparel">
+        <span>Shop the series</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="M12 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== COLLECTIONS ==================== -->
+  <section class="section section-collections" id="collections">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span>Shop by category</p>
+        <h2 class="section-title">Find your <span class="text-accent">arena.</span></h2>
+        <p class="section-lead">Whatever your game, we've got the gear to match your ambition.</p>
+      </div>
+
+      <div class="collections-grid">
+        <a class="collection-card collection-card--tall" href="#shop" data-filter-link="footwear">
+          <div class="collection-media">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=900&auto=format&fit=crop"
+              alt="Red performance running shoe" loading="lazy" />
+          </div>
+          <div class="collection-overlay"></div>
+          <div class="collection-content">
+            <p class="collection-label">Collection</p>
+            <h3 class="collection-title">Footwear</h3>
+            <span class="collection-cta">Shop now <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="M12 5l7 7-7 7" />
+              </svg></span>
+          </div>
+        </a>
+
+        <a class="collection-card collection-card--wide" href="#shop" data-filter-link="apparel">
+          <div class="collection-media">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=900&auto=format&fit=crop"
+              alt="Athlete in sports apparel" loading="lazy" />
+          </div>
+          <div class="collection-overlay"></div>
+          <div class="collection-content">
+            <p class="collection-label">Collection</p>
+            <h3 class="collection-title">Apparel</h3>
+            <span class="collection-cta">Shop now <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="M12 5l7 7-7 7" />
+              </svg></span>
+          </div>
+        </a>
+
+        <a class="collection-card collection-card--wide" href="#shop" data-filter-link="equipment">
+          <div class="collection-media">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=900&auto=format&fit=crop"
+              alt="Gym training equipment" loading="lazy" />
+          </div>
+          <div class="collection-overlay"></div>
+          <div class="collection-content">
+            <p class="collection-label">Collection</p>
+            <h3 class="collection-title">Equipment</h3>
+            <span class="collection-cta">Shop now <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="M12 5l7 7-7 7" />
+              </svg></span>
+          </div>
+        </a>
+
+        <a class="collection-card collection-card--tall" href="#shop" data-filter-link="accessories">
+          <div class="collection-media">
+            <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?q=80&w=1200&auto=format&fit=crop"
+              alt="Sports accessories and gym gear" loading="lazy" />
+          </div>
+          <div class="collection-overlay"></div>
+          <div class="collection-content">
+            <p class="collection-label">Collection</p>
+            <h3 class="collection-title">Accessories</h3>
+            <span class="collection-cta">Shop now <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="M12 5l7 7-7 7" />
+              </svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== WHY HANEEF SPORTS ==================== -->
+  <section class="section section-about" id="about">
+    <div class="container about-layout">
+      <div class="about-media">
+        <div class="about-media-main">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=900&auto=format&fit=crop"
+            alt="Athlete training with focus and intensity" loading="lazy" />
+        </div>
+        <div class="about-media-badge">
+          <span class="about-badge-top">Since</span>
+          <span class="about-badge-num">2018</span>
+          <span class="about-badge-bottom">Built for athletes</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Why Haneef Sports</p>
+        <h2 class="section-title">Made by athletes.<br /><span class="text-accent">Made for you.</span></h2>
+        <p class="section-lead">We believe great gear shouldn't hold you back &mdash; it should push you forward. Every
+          product we carry is tested for performance, comfort, and durability.</p>
+        <ul class="feature-list">
+          <li class="feature-item">
+            <span class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M13 2L4 14h7l-1 8 10-12h-7z" />
+              </svg>
+            </span>
+            <div>
+              <h3>Performance-first design</h3>
+              <p>Gear engineered to move with you, not against you.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-5" />
+              </svg>
+            </span>
+            <div>
+              <h3>Quality you can trust</h3>
+              <p>Premium materials, rigorously tested for real-world use.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18" />
+                <path d="M12 3a15 15 0 0 1 4 9 15 15 0 0 1-4 9 15 15 0 0 1-4-9 15 15 0 0 1 4-9z" />
+              </svg>
+            </span>
+            <div>
+              <h3>For every athlete</h3>
+              <p>From beginners to pros &mdash; gear for every level and every sport.</p>
+            </div>
+          </li>
+        </ul>
+        <a class="btn btn-primary" href="#shop">Shop now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section section-testimonials">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span>What athletes say</p>
+        <h2 class="section-title">Trusted by the <span class="text-accent">driven.</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-quote">"The quality is unreal for the price. My Velocity runners are the most
+            comfortable shoes I've ever trained in. Already ordered a second pair."</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar"
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=120&auto=format&fit=crop&face"
+              alt="Portrait of Marcus T." loading="lazy" />
+            <div>
+              <p class="testimonial-name">Marcus T.</p>
+              <p class="testimonial-meta">Runner &amp; fitness coach</p>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-quote">"Fast shipping, great packaging, and the gear actually holds up. The training kit
+            is my go-to for every gym session. Highly recommend."</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar"
+              src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=120&auto=format&fit=crop&face"
+              alt="Portrait of Sofia R." loading="lazy" />
+            <div>
+              <p class="testimonial-name">Sofia R.</p>
+              <p class="testimonial-meta">CrossFit athlete</p>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-quote">"Finally a sports store that gets it. Clean design, solid products, no gimmicks.
+            Haneef Sports has become my one-stop shop for all my gear."</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar"
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=120&auto=format&fit=crop&face"
+              alt="Portrait of Daniel K." loading="lazy" />
+            <div>
+              <p class="testimonial-name">Daniel K.</p>
+              <p class="testimonial-meta">Amateur footballer</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NEWSLETTER / CONTACT ==================== -->
+  <section class="section section-newsletter" id="contact">
+    <div class="container newsletter-layout">
+      <div class="newsletter-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Join the crew</p>
+        <h2 class="section-title">Get <span class="text-accent">10% off</span> your first order.</h2>
+        <p class="section-lead">Sign up for drops, exclusive offers, and training tips. No spam &mdash; just the good
+          stuff.</p>
+        <div class="newsletter-perks">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M20 6L9 17l-5-5" />
+            </svg> Early access to drops</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M20 6L9 17l-5-5" />
+            </svg> Exclusive deals</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M20 6L9 17l-5-5" />
+            </svg> Unsubscribe anytime</span>
+        </div>
+      </div>
+      <div class="newsletter-form-wrap">
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label class="field-label" for="newsletter-email">Email address</label>
+          <div class="newsletter-field">
+            <input type="email" id="newsletter-email" class="field-input" placeholder="you@example.com"
+              autocomplete="email" required />
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Subscribe</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+          <p class="form-note" id="newsletter-note" role="status" aria-live="polite"></p>
+        </form>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <span class="contact-card-label">Email</span>
+            <p class="contact-card-value">hello@haneefsports.com</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card-label">Support</span>
+            <p class="contact-card-value">Mon&ndash;Sat, 9am&ndash;6pm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#home" aria-label="Haneef Sports home">
+          <span class="brand-mark">
+            <img class="brand-logo" src="assets/haneef-sports-logo.jpg" alt="Haneef Sports logo" width="42" height="42"
+              loading="lazy" />
+          </span>
+          <span class="brand-name">Haneef <span class="brand-accent">Sports</span></span>
+        </a>
+        <p class="footer-tagline">Premium sports gear for athletes who refuse to settle.</p>
+        <div class="footer-socials">
+          <a class="social-link" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a class="social-link" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round">
+              <path d="M18 3h-3a5 5 0 0 0-5 5v3H7v4h3v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1h3V3z" />
+            </svg>
+          </a>
+          <a class="social-link" href="https://www.x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+          <a class="social-link" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
+            aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+              <path d="M9.75 15.02l5.75-3.27-5.75-3.27v6.54z" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-heading">Shop</p>
+          <ul>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="products.html?category=footwear">Footwear</a></li>
+            <li><a href="products.html?category=apparel">Apparel</a></li>
+            <li><a href="products.html?category=equipment">Equipment</a></li>
+            <li><a href="products.html?category=accessories">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Company</p>
+          <ul>
+            <li><a href="about.html">About Haneef Sports</a></li>
+            <li><a href="blog.html">Journal / Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="account.html">Customer Account</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Help</p>
+          <ul>
+            <li><a href="delivery.html">Delivery &amp; Returns</a></li>
+            <li><a href="delivery.html#track">Track an Order</a></li>
+            <li><a href="delivery.html#faq">FAQ</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> Haneef Sports. All rights reserved.</p>
+      <p class="footer-note">Built for the driven.</p>
+    </div>
+  </footer>
+  <!-- ==================== PRODUCT QUICK VIEW MODAL ==================== -->
+  <div class="modal" id="product-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Close product details">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+      <div class="modal-layout">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+          <span class="product-badge modal-badge" id="modal-badge"></span>
+        </div>
+        <div class="modal-body">
+          <p class="modal-category" id="modal-category"></p>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <div class="modal-meta">
+            <div class="modal-rating" id="modal-rating"></div>
+            <span class="modal-reviews" id="modal-reviews"></span>
+          </div>
+          <p class="modal-price" id="modal-price"></p>
+          <p class="modal-description" id="modal-description"></p>
+          <div class="modal-options">
+            <p class="option-label">Size</p>
+            <div class="size-options" id="modal-sizes">
+              <!-- sizes rendered by JS -->
+            </div>
+          </div>
+          <div class="modal-actions">
+            <div class="qty-control">
+              <button class="qty-btn" id="qty-decrease" aria-label="Decrease quantity">-</button>
+              <input type="number" class="qty-input" id="qty-input" value="1" min="1" max="10" aria-label="Quantity" />
+              <button class="qty-btn" id="qty-increase" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="btn btn-primary btn-add-cart" id="modal-add-cart">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M6 8V6a6 6 0 1 1 12 0v2" />
+                <path d="M3 8h18l-1 13H4L3 8z" />
+              </svg>
+              <span>Add to cart</span>
+            </button>
+          </div>
+          <p class="modal-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="M12 5l7 7-7 7" />
+              <path d="M3 19h18" />
+            </svg>
+            Free shipping on orders over $75
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CART DRAWER ==================== -->
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping cart">
+      <div class="cart-header">
+        <h2 class="cart-title">Your Cart <span class="cart-title-count" id="cart-title-count">(0)</span></h2>
+        <button class="modal-close" id="cart-close" aria-label="Close cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+      <div class="cart-body" id="cart-items">
+        <!-- Cart items rendered by JS -->
+      </div>
+      <div class="cart-footer" id="cart-footer">
+        <div class="cart-shipping" id="cart-shipping">
+          <p class="cart-shipping-msg" id="cart-shipping-msg"></p>
+          <div class="cart-shipping-bar"><span class="cart-shipping-fill" id="cart-shipping-fill"></span></div>
+        </div>
+        <div class="cart-totals">
+          <div class="cart-total-row">
+            <span>Subtotal</span>
+            <span class="cart-subtotal" id="cart-subtotal">$0.00</span>
+          </div>
+          <p class="cart-total-note">Shipping &amp; taxes calculated at checkout.</p>
+        </div>
+        <button class="btn btn-primary btn-checkout" id="checkout-btn">
+          <span>Checkout</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="M12 5l7 7-7 7" />
+          </svg>
+        </button>
+        <button class="btn btn-ghost-dark btn-continue" id="continue-shopping">Continue shopping</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ==================== TOAST / NOTIFICATIONS ==================== -->
+  <div class="toast-wrap" id="toast-wrap" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round">
+      <path d="M12 19V5" />
+      <path d="M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="data.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
